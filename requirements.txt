@@ -1,0 +1,9 @@
+cassandra-driver
+pandas
+numpy
+matplotlib
+seaborn
+python-dotenv
+tqdm
+psutil
+tabulate

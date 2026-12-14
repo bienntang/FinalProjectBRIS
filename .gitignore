@@ -1,0 +1,41 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Konfigurasi lokal
+.env
+
+# Dataset mentah & arsip (unduh terpisah dari data.bris.ac.uk)
+data/raw/
+data/processed/
+*.zip
+*.tar
+*.tar.gz
+
+# Dokumen laporan & berkas tugas
+docs/
+*.docx
+~$*.docx
+*.pdf
+proyek_akhir_03_column_family_database.md
+
+# Skrip generator dokumen & grafik tambahan
+scripts/build_docx_report*.py
+scripts/generate_extra_figures.py
+scripts/generate_report.py
+
+# Seluruh output hasil eksekusi (bisa direproduksi ulang lewat skrip)
+outputs/*
+!outputs/.gitkeep
+
+# Editor, OS, & log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

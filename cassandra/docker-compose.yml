@@ -1,0 +1,25 @@
+services:
+  cassandra:
+    image: cassandra:4.1
+    container_name: cassandra-bristol
+    hostname: cassandra-bristol
+    restart: unless-stopped
+
+    environment:
+      CASSANDRA_CLUSTER_NAME: BristolSmartBuilding
+      CASSANDRA_DC: datacenter1
+      CASSANDRA_RACK: rack1
+      CASSANDRA_ENDPOINT_SNITCH: GossipingPropertyFileSnitch
+      MAX_HEAP_SIZE: 2G
+      HEAP_NEWSIZE: 400M
+
+    ports:
+      - "9042:9042"
+
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+
+    mem_limit: 4g
+
+volumes:
+  cassandra_data:
